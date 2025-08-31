@@ -38,8 +38,8 @@ Includes **gesture-based scrolling**, **keyboard shortcuts**, and **pose estimat
 
 ### 🚀 Installation
 1. Clone the repository:
-git clone https://github.com/your-username/ai-hand-gesture-control.git
-cd ai-hand-gesture-control
+git clone https://github.com/ibramatrix/gesture-control.git
+cd gesture-control
 
 2.(Optional) Create and activate a virtual environment:
 python -m venv venv
